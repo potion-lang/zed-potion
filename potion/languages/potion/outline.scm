@@ -8,12 +8,6 @@
   "module" @context
   name: (string) @name) @item
 
-(config_block
-  (config) @name) @item
-
-(config_entry
-  application: (map_key) @name) @item
-
 (source_file
   (provide_block
     (provide) @name) @item)

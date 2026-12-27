@@ -302,8 +302,6 @@
 (test_declaration "receives" @keyword)
 (assert) @keyword
 
-(config) @keyword
-
 ; `provide { Log as Audit: once Console("audit") }`, `provide struct`,
 ; `provide Users();`, `= provided Audit ?? Console("x")`
 [(provide) (provided) (once) (scoped)] @keyword
