@@ -5,12 +5,11 @@ schema_version = 1
 authors = ["Ahmet Türk"]
 description = "Potion language support: syntax highlighting, indentation, brackets, outline, comments; potion.lock as TOML; SQL in sql\"...\" and .sql files."
 
-# Zed builds the grammar from a git commit of this repository, in `path`. After
-# changing the grammar, commit it and run editors/zed/sync.sh to update `rev`.
+# Zed builds the grammar from this commit. After changing the grammar, push it
+# and run sync.sh to update `rev`.
 [grammars.potion]
-repository = "file:///Users/uvv/dev/personal/potion"
-rev = "f6f683b7c43f525ba117b7f56bc5fb52ab0a4f3b"
-path = "editors/tree-sitter-potion"
+repository = "https://github.com/potion-language/tree-sitter-potion"
+rev = "bf94fa078b3153f2e9619e1c413ee883a8b4adb1"
 
 # potion.lock is TOML: the grammar of Zed's TOML extension, at the same commit.
 [grammars.toml]
