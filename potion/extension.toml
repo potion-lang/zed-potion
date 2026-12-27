@@ -9,7 +9,7 @@ description = "Potion language support: syntax highlighting, indentation, bracke
 # and run sync.sh to update `rev`.
 [grammars.potion]
 repository = "https://github.com/potion-language/tree-sitter-potion"
-rev = "bf94fa078b3153f2e9619e1c413ee883a8b4adb1"
+rev = "f11a13708f9bcc85ebc6fb072d28e3195aa56c51"
 
 # potion.lock is TOML: the grammar of Zed's TOML extension, at the same commit.
 [grammars.toml]

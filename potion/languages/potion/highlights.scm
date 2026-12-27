@@ -304,6 +304,12 @@
 
 (config) @keyword
 
+; `provide { Log as Audit: once Console("audit") }`, `provide struct`,
+; `provide Users();`, `= provided Audit ?? Console("x")`
+[(provide) (provided) (once) (scoped)] @keyword
+(provide_entry name: (identifier) @type)
+(provided_value name: (identifier) @type)
+
 ; Constants: `export const READ = 0b100;`, and a name in capitals wherever
 ; it stands (`READ ->`, `Files.READ`, `1..MAX`). Last, so they win.
 ((identifier) @constant

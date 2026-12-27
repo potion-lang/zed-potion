@@ -14,7 +14,19 @@
 (config_entry
   application: (map_key) @name) @item
 
+(source_file
+  (provide_block
+    (provide) @name) @item)
+
+(source_file
+  (provide_block
+    (provide_entry
+      type: (type) @name
+      "as"? @context
+      name: (identifier)? @name) @item))
+
 (struct_declaration
+  (provide)? @context
   (partial)? @context
   "struct" @context
   name: (identifier) @name) @item
