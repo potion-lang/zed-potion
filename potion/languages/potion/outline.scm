@@ -1,5 +1,6 @@
 (module_declaration
   (partial)? @context
+  (native)? @context
   (pure)? @context
   "module" @context
   name: (identifier) @name) @item
@@ -22,6 +23,7 @@
 (struct_declaration
   (provide)? @context
   (partial)? @context
+  (native)? @context
   "struct" @context
   name: (identifier) @name) @item
 
@@ -48,12 +50,6 @@
   parameters: (parameter_list) @context.extra) @item
 
 (struct_field
-  name: (field_name) @name
-  ":" @context.extra
-  type: (type) @context.extra) @item
-
-(native_field
-  (native) @context
   name: (field_name) @name
   ":" @context.extra
   type: (type) @context.extra) @item
@@ -113,6 +109,7 @@
 
 (server_declaration
   (partial)? @context
+  (native)? @context
   "server" @context
   name: (identifier) @name) @item
 

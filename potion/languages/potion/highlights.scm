@@ -208,7 +208,7 @@
 ((call_expression function: (identifier) @function.builtin)
   (#any-of? @function.builtin "send" "self" "send_after" "monitor" "demonitor" "cancel_timer" "link" "unlink"))
 (function_declaration (native) @keyword)
-(native_field (native) @keyword)
+(struct_declaration (native) @keyword)
 
 ; Lambdas
 (lambda "->" @operator)
