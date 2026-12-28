@@ -82,6 +82,10 @@
 (use_declaration "use" @keyword)
 (path (identifier) @type)
 (rest_parameter) @operator
+; `...A`: any number of types
+(rest_type "..." @operator)
+(rest_type name: (identifier) @type)
+(parameter "..." @operator)
 ; `@Http.get(...)`: the `@` and the annotation function's name
 (annotation "@" @attribute)
 (annotation name: (path (identifier) @attribute .))
