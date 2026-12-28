@@ -52,6 +52,12 @@
   ":" @context.extra
   type: (type) @context.extra) @item
 
+(native_field
+  (native) @context
+  name: (field_name) @name
+  ":" @context.extra
+  type: (type) @context.extra) @item
+
 (function_declaration
   (visibility)? @context
   (pure)? @context
