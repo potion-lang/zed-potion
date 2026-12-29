@@ -1,21 +1,21 @@
 # Potion for Zed
 
-[Potion](https://github.com/potion-language/potion) support for the [Zed](https://zed.dev) editor: syntax highlighting,
+[Potion](https://github.com/potion-lang/potion) support for the [Zed](https://zed.dev) editor: syntax highlighting,
 formatting, live compiler errors and warnings, completion, go-to-definition, references and rename.
 
 | Directory | What it is |
 |---|---|
-| `potion/` | The language and its [grammar](https://github.com/potion-language/tree-sitter-potion). It has no Rust code and installs right away. |
+| `potion/` | The language and its [grammar](https://github.com/potion-lang/tree-sitter-potion). It has no Rust code and installs right away. |
 | `potion-lsp/` | Starts the language server, `potion-lsp`. It is written in Rust and compiled to WebAssembly, so it needs rustup. |
 | `sync.sh` | Copies the grammar's queries into `potion/` and points the extension at the grammar's last commit. |
 
-What the server and the formatter do is described [next to their code](https://github.com/potion-language/potion/blob/main/editors/README.md).
+What the server and the formatter do is described [next to their code](https://github.com/potion-lang/potion/blob/main/editors/README.md).
 
 ## Installation
 
 ### 1. Install the tools
 
-In a clone of [potion](https://github.com/potion-language/potion):
+In a clone of [potion](https://github.com/potion-lang/potion):
 
 ```bash
 cargo install --path editors/potion-fmt --root ~/.local
