@@ -49,6 +49,8 @@
 (type (identifier) @type)
 (cast_expression type: (type) @type.builtin)
 (cast_expression type: (type (identifier) @type))
+((cast_expression type: (type) @type)
+  (#match? @type "^[A-Z]"))
 ((type (identifier) @type.builtin)
   (#any-of? @type.builtin "int" "int64" "float" "number" "bool" "void" "atom" "string" "pid" "bytes" "regex" "unknown" "node"))
 (generic_type name: (identifier) @type)
