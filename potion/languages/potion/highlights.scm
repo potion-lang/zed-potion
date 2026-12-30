@@ -54,6 +54,7 @@
 ((type (identifier) @type.builtin)
   (#any-of? @type.builtin "int" "int64" "float" "number" "bool" "void" "atom" "string" "pid" "bytes" "regex" "unknown" "node"))
 (generic_type name: (identifier) @type)
+(keyed_type (identifier) @type)
 ((generic_type name: (identifier) @type.builtin)
   (#any-of? @type.builtin "list" "map" "pid" "Result" "Option" "server" "Topic" "ref" "stream" "task"))
 ((type (identifier) @type.builtin)
@@ -146,6 +147,7 @@
 
 ["(" ")" "{" "}" "[" "]"] @punctuation.bracket
 (generic_type ["<" ">"] @punctuation.bracket)
+(keyed_type ["[" "]"] @punctuation.bracket)
 ; (after the brackets, so the closing `}` matches the `${`)
 (interpolation "${" @punctuation.special "}" @punctuation.special)
 
